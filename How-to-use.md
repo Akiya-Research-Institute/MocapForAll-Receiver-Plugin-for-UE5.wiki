@@ -35,6 +35,6 @@ In MocapForAll,
 - **select the model of the MetaHuman which has the same sex, size and weight as the MetaHuman you want to animate.**
 - turn on "Settings > Data export > VMT protocol > **Send bones**"
 - turn on "Settings > General > Capture hand" if you want to capture finger movements.
-- enter the same IP address as the receiver plugin in "Settings > Data export > destination IP address for VMT and VMC"
+- enter the IP address of the PC which runs the receiver plugin in "Settings > Data export > destination IP address for VMT and VMC". If receiver plugin runs on the same PC, enter 127.0.0.1.
 - enter the same port as the receiver plugin in "Settings > Data export > VMT protocol > Send tracking points"
 >![image](https://user-images.githubusercontent.com/89242761/130410665-791bc436-059c-4cbb-bc0b-517a93608feb.png)
