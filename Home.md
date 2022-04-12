@@ -1,4 +1,3 @@
-[How to use in English](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE5/wiki/How-to-use)
+See the wiki page of the [UE4 version](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use).
 
-
-[日本語版つかいかた](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE5/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)
+[UE4版のWiki](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)を見てください。
